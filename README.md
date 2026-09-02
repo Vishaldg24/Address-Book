@@ -226,27 +226,6 @@ This allows the contact information to remain available even after the applicati
 
 ---
 
-## 📸 Screenshots
-
-Add your actual terminal screenshots here:
-
-```markdown
-### Main Menu
-
-![Main Menu](screenshots/main-menu.png)
-
-### Add Contact
-
-![Add Contact](screenshots/add-contact.png)
-
-### Search Contact
-
-![Search Contact](screenshots/search-contact.png)
-
-### Display Contacts
-
-![Display Contacts](screenshots/display-contacts.png)
-```
 
 Recommended folder:
 
@@ -292,15 +271,6 @@ This project helped me improve my understanding of:
 
 ---
 
-## 👨‍💻 Author
-
-### Vishal Gangadhar
-
-**C Programmer | C++ | Data Structures & Algorithms | Systems Programming**
-
-I'm continuously working on improving my programming fundamentals, problem-solving skills, and understanding of software systems.
-
----
 
 <p align="center">
   ⭐ If you found this project useful, consider giving it a star!
